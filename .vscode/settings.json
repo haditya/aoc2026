@@ -1,0 +1,35 @@
+{
+    "ruff.lineLength": 120,
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "charliermarsh.ruff",
+        "editor.codeActionsOnSave": {
+            "source.fixAll": "explicit",
+            "source.organizeImports": "explicit"
+        }
+    },
+    "python.languageServer": "None",
+    "python.envFile": "${workspaceFolder}/.env",
+    "python.testing.pytestEnabled": true,
+    "python.testing.pytestArgs": [
+        "tests"
+    ],
+    "python.testing.cwd": "${workspaceFolder}",
+    "chat.disableAIFeatures": true,
+    "python.terminal.activateEnvironment": true,
+    "ty.disableLanguageServices": false,
+    "ty.interpreter": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "ty.path": [
+        "${workspaceFolder}/.venv/Scripts/ty.exe"
+    ],
+    "ty.trace.server": "verbose",
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.terminal.activateEnvInCurrentTerminal": true,
+    "ruff.path": [
+        "${workspaceFolder}/.venv/Scripts/ruff.exe"
+    ],
+    "ruff.interpreter": [
+        "${workspaceFolder}/.venv/Scripts/python.exe"
+    ]
+    
+}
