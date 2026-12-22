@@ -4,9 +4,9 @@ from typing import Literal
 import pytest
 
 from day01.day01 import AocDay01
+from day02.day02 import AocDay02
+from day03.day03 import AocDay03
 
-# from day02.day02 import AocDay02
-# from day03.day03 import AocDay03
 # from day04.day04 import AocDay04
 # from day05.day05 import AocDay05
 # from day06.day06 import AocDay06
@@ -18,8 +18,8 @@ from helpers.aoc_logger import get_aoc_logger
 
 input_map = {
     AocDay.Day01: AocDay01,
-    # AocDay.Day02: AocDay02,
-    # AocDay.Day03: AocDay03,
+    AocDay.Day02: AocDay02,
+    AocDay.Day03: AocDay03,
     # AocDay.Day04: AocDay04,
     # AocDay.Day05: AocDay05,
     # AocDay.Day06: AocDay06,
